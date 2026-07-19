@@ -1,0 +1,35 @@
+{
+  "name": "kenechukwu-portfolio",
+  "version": "1.0.0",
+  "description": "Professional portfolio website for Kenechukwu Maxwell Nwazue - Full Stack Developer at Solo Tech AI",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "build": "echo 'Build complete - static files ready for deployment'",
+    "test": "echo 'Tests not configured' && exit 0"
+  },
+  "keywords": [
+    "portfolio",
+    "full-stack",
+    "developer",
+    "ai",
+    "solo-tech",
+    "responsive",
+    "dark-theme"
+  ],
+  "author": "Kenechukwu Maxwell Nwazue",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "nodemailer": "^6.9.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

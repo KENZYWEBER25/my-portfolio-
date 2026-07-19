@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kenechukwu Maxwell Nwazue | Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>LEO<span class="logo-bracket"
+            >/&gt;</span
+          >
+        </a>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#resume" class="nav-link">Resume</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section with Typing Animation -->
+    <section id="home" class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">Kenechukwu Maxwell Nwazue</h1>
+          <h2 class="hero-subtitle">
+            <span class="typing-text" id="typingText"></span>
+            <span class="cursor">|</span>
+          </h2>
+          <p class="hero-description">
+            Full Stack Developer at <span class="highlight">Solo Tech AI</span>.
+            Crafting intelligent digital solutions that merge innovation with
+            functionality Passionate about building scalable web applications
+            and integrating AI
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-secondary">Let's Talk</a>
+          </div>
+          <div class="hero-socials">
+            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="hero-image-wrapper">
+            <div class="hero-image-bg"></div>
+            <div class="hero-i">
+              <img
+                src="image/Personal.jpg"
+                alt="Profile photo of Kenechukwu Maxwell Nwazue"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <div class="mouse">
+          <div class="wheel"></div>
+        </div>
+        <p>Scroll Down</p>
+      </div>
+    </section>
+
+    <!-- About Section with Stats Counter -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-subtitle">Get To Know Me</p>
+          <h2 class="section-title">About Me</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="about-content">
+          <div class="about-stats">
+            <div class="stat-card fade-in">
+              <div class="stat-number" data-target="5">0</div>
+              <span class="stat-suffix">+</span>
+              <p class="stat-label">Years Experience</p>
+            </div>
+            <div class="stat-card fade-in">
+              <div class="stat-number" data-target="50">0</div>
+              <span class="stat-suffix">+</span>
+              <p class="stat-label">Projects Completed</p>
+            </div>
+            <div class="stat-card fade-in">
+              <div class="stat-number" data-target="30">0</div>
+              <span class="stat-suffix">+</span>
+              <p class="stat-label">Happy Clients</p>
+            </div>
+          </div>
+
+          <div class="about-text fade-in">
+            <h3>Passionate Developer & AI Enthusiast</h3>
+            <p>
+              I'm a dedicated Full Stack Developer currently working at
+              <strong>Solo Tech AI</strong>, where I specialize in building
+              intelligent, scalable web applications.
+            </p>
+            <p>
+              With expertise spanning frontend aesthetics to backend
+              architecture, I bridge the gap between design and functionality.
+              I'm particularly passionate about integrating AI solutions into
+              web applications.
+            </p>
+
+            <div class="skills-container fade-in">
+              <h4>Technical Skills</h4>
+              <div class="skills-grid">
+                <div class="skill-item">
+                  <i class="fab fa-html5"></i><span>HTML5</span>
+                </div>
+                <div class="skill-item">
+                  <i class="fab fa-css3-alt"></i><span>CSS3</span>
+                </div>
+                <div class="skill-item">
+                  <i class="fab fa-js"></i><span>JavaScript</span>
+                </div>
+                <div class="skill-item">
+                  <i class="fab fa-react"></i><span>React</span>
+                </div>
+                <div class="skill-item">
+                  <i class="fab fa-node"></i><span>Node.js</span>
+                </div>
+                <div class="skill-item">
+                  <i class="fab fa-python"></i><span>Python</span>
+                </div>
+                <div class="skill-item">
+                  <i class="fas fa-database"></i><span>MongoDB</span>
+                </div>
+                <div class="skill-item">
+                  <i class="fas fa-brain"></i><span>AI/ML</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section with Filtering -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-subtitle">My Recent Work</p>
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="projects-filter fade-in">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="sports">Sports</button>
+          <button class="filter-btn" data-filter="delivery">Delivery</button>
+          <button class="filter-btn" data-filter="investment">
+            Investment
+          </button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Sports Website Project -->
+          <div class="project-card fade-in" data-category="sports">
+            <div class="project-image">
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="#" class="project-link" title="View Live"
+                    ><i class="fas fa-external-link-alt"></i
+                  ></a>
+                  <a href="#" class="project-link" title="View Code"
+                    ><i class="fab fa-github"></i
+                  ></a>
+                </div>
+              </div>
+              <div class="project-placeholder sports-bg">
+                <i class="fas fa-running"></i>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-category">Sports Platform</span>
+              <h3 class="project-title">ProSports Arena</h3>
+              <p class="project-description">
+                A comprehensive sports management platform featuring live
+                scores, player statistics, team management, and real-time match
+                tracking with AI-powered performance analytics.
+              </p>
+              <div class="project-tech">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>Socket.io</span>
+                <span>TensorFlow</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Delivery Company Website -->
+          <div class="project-card fade-in" data-category="delivery">
+            <div class="project-image">
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="#" class="project-link" title="View Live"
+                    ><i class="fas fa-external-link-alt"></i
+                  ></a>
+                  <a href="#" class="project-link" title="View Code"
+                    ><i class="fab fa-github"></i
+                  ></a>
+                </div>
+              </div>
+              <div class="project-placeholder delivery-bg">
+                <i class="fas fa-shipping-fast"></i>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-category">Logistics</span>
+              <h3 class="project-title">SwiftLogistics Pro</h3>
+              <p class="project-description">
+                End-to-end delivery management system with real-time GPS
+                tracking, route optimization, automated dispatching, and
+                predictive delivery time estimation using machine learning.
+              </p>
+              <div class="project-tech">
+                <span>Vue.js</span>
+                <span>Express</span>
+                <span>PostgreSQL</span>
+                <span>Google Maps API</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Investment Website -->
+          <div class="project-card fade-in" data-category="investment">
+            <div class="project-image">
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="#" class="project-link" title="View Live"
+                    ><i class="fas fa-external-link-alt"></i
+                  ></a>
+                  <a href="#" class="project-link" title="View Code"
+                    ><i class="fab fa-github"></i
+                  ></a>
+                </div>
+              </div>
+              <div class="project-placeholder investment-bg">
+                <i class="fas fa-chart-line"></i>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-category">FinTech</span>
+              <h3 class="project-title">WealthWise AI</h3>
+              <p class="project-description">
+                Intelligent investment platform offering portfolio management,
+                AI-driven stock predictions, risk assessment tools, and
+                automated trading strategies with comprehensive market
+                analytics.
+              </p>
+              <div class="project-tech">
+                <span>Next.js</span>
+                <span>Python</span>
+                <span>Django</span>
+                <span>TradingView API</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume Section with Tab System -->
+    <section id="resume" class="resume">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-subtitle">My Journey</p>
+          <h2 class="section-title">Resume & CV</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="resume-content fade-in">
+          <div class="resume-tabs">
+            <button class="tab-btn active" data-tab="experience">
+              Experience
+            </button>
+            <button class="tab-btn" data-tab="education">Education</button>
+            <button class="tab-btn" data-tab="certifications">
+              Certifications
+            </button>
+          </div>
+
+          <!-- Experience Tab -->
+          <div class="tab-content active" id="experience">
+            <div class="timeline">
+              <div class="timeline-item fade-in">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">2022 - Present</span>
+                  <h3>Full Stack Developer</h3>
+                  <h4>Solo Tech AI Company</h4>
+                  <ul>
+                    <li>
+                      Lead development of AI-integrated web applications serving
+                      50,000+ users
+                    </li>
+                    <li>
+                      Architect and implement scalable backend systems using
+                      Node.js and Python
+                    </li>
+                    <li>
+                      Collaborate with data science teams to deploy machine
+                      learning models
+                    </li>
+                    <li>
+                      Optimize application performance, achieving 40% faster
+                      load times
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="timeline-item fade-in">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">2020 - 2022</span>
+                  <h3>Frontend Developer</h3>
+                  <h4>Tech Innovators Ltd</h4>
+                  <ul>
+                    <li>
+                      Developed responsive web interfaces for e-commerce
+                      platforms
+                    </li>
+                    <li>
+                      Implemented modern UI/UX designs using React and Vue.js
+                    </li>
+                    <li>
+                      Reduced bounce rate by 25% through performance
+                      optimization
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education Tab -->
+          <div class="tab-content" id="education">
+            <div class="timeline">
+              <div class="timeline-item fade-in">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">2016 - 2020</span>
+                  <h3>Bachelor of Science in Computer Science</h3>
+                  <h4>University of Technology</h4>
+                  <p>
+                    First Class Honors. Specialized in Artificial Intelligence
+                    and Software Engineering.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications Tab -->
+          <div class="tab-content" id="certifications">
+            <div class="cert-grid">
+              <div class="cert-card fade-in">
+                <i class="fab fa-aws"></i>
+                <h4>AWS Certified Solutions Architect</h4>
+                <p>Amazon Web Services</p>
+                <span class="cert-year">2023</span>
+              </div>
+              <div class="cert-card fade-in">
+                <i class="fas fa-brain"></i>
+                <h4>TensorFlow Developer Certificate</h4>
+                <p>Google</p>
+                <span class="cert-year">2022</span>
+              </div>
+              <div class="cert-card fade-in">
+                <i class="fab fa-microsoft"></i>
+                <h4>Azure AI Engineer Associate</h4>
+                <p>Microsoft</p>
+                <span class="cert-year">2023</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="download-section fade-in">
+            <h3>Download Full Documents</h3>
+            <div class="download-buttons">
+              <a
+                href="#"
+                class="btn btn-download"
+                onclick="downloadFile('resume')"
+              >
+                <i class="fas fa-file-pdf"></i> Download Resume (PDF)
+              </a>
+              <a href="#" class="btn btn-download" onclick="downloadFile('cv')">
+                <i class="fas fa-file-word"></i> Download CV (DOCX)
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section with Working Form -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-subtitle">Get In Touch</p>
+          <h2 class="section-title">Contact Me</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="contact-content">
+          <div class="contact-info fade-in">
+            <div class="contact-card">
+              <i class="fas fa-envelope"></i>
+              <h3>Email</h3>
+              <p>kenechukwu.nwazue@example.com</p>
+            </div>
+            <div class="contact-card">
+              <i class="fas fa-phone"></i>
+              <h3>Phone</h3>
+              <p>+234 8144-220-459</p>
+              <h3>fiverr</h3>
+              <p>@kenechukwubest25</p>
+              <h3>LINKEDIN</h3>
+              <p>KENECHUKWU MAXWELL NWAZUE</p>
+            </div>
+            <div class="contact-card">
+              <i class="fas fa-map-marker-alt"></i>
+              <h3>Location</h3>
+              <p>Lagos, Nigeria</p>
+            </div>
+          </div>
+
+          <form class="contact-form fade-in" id="contactForm">
+            <div class="form-group">
+              <input type="text" id="name" required placeholder=" " />
+              <label for="name">Your Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" required placeholder=" " />
+              <label for="email">Your Email</label>
+            </div>
+            <div class="form-group">
+              <input type="text" id="subject" required placeholder=" " />
+              <label for="subject">Subject</label>
+            </div>
+            <div class="form-group">
+              <textarea
+                id="message"
+                rows="5"
+                required
+                placeholder=" "
+              ></textarea>
+              <label for="message">Your Message</label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <script src="main.js"></script>
+  </body>
+</html>
